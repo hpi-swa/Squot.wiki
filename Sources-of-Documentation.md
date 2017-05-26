@@ -1,0 +1,3 @@
+- https://www.kernel.org/pub/software/scm/git/docs/technical
+- https://github.com/git/git/tree/master/Documentation
+- https://git-scm.com/docs/user-manual/2.6.2#object-details
