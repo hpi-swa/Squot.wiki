@@ -1,3 +1,18 @@
+# Release Tests
+
+## Tracking a Package
+
+1. Create a new category for the new package in the System Browser. Add a new class in it. Add a method to it.
+1. Create an empty folder in the filesystem.
+1. In the Git Browser, right click in the Projects list and choose 'Add project'. _You are prompted to enter the new project's name._
+1. Enter 'releasetest1' as the new project's name and click 'accept'. _Another dialog appears, prompting to select a folder._
+1. Choose the empty folder created previously, and click 'ok'. _The new project should show up in the project list in the Git Browser._
+1. Right-click on the new project *releasetest1*. Choose 'Start tracking packages'. _A dialog prompting for a selection of categories opens._
+1. Select the newly created category and click accept. _Another dialog appears, prompting to select a folder. The root of the folder tree is the previously selected project location, the empty folder you created previously._
+1. Choose the root folder in the dialog and click 'ok'. _No more dialogs appear._
+1. In the Git Browser, click 'Commit' while the project 'releasetest1' is selected. _A window opens which allows you to view the to-be-committed changes and to enter the commit message. The tree of to-be-committed changes lists your package name, followed by '.package' as a top node._
+1. Expand all nodes in the tree of changes. Then enter a message and click 'Commit'. _A new commit is created. It appears in the list of commits in the Git Browser, while the project 'releasetest1' is selected. Its message equals the message you have previously entered. The list of objects in the Git Browser includes an item with your package's name, followed by '.package'.
+
 # Git Browser
 
 ## Tracking a Workspace
