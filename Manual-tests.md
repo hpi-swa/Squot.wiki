@@ -11,7 +11,15 @@
 1. Select the newly created category and click accept. _Another dialog appears, prompting to select a folder. The root of the folder tree is the previously selected project location, the empty folder you created previously._
 1. Choose the root folder in the dialog and click 'ok'. _No more dialogs appear._
 1. In the Git Browser, click 'Commit' while the project 'releasetest1' is selected. _A window opens which allows you to view the to-be-committed changes and to enter the commit message. The tree of to-be-committed changes lists your package name, followed by '.package' as a top node._
-1. Expand all nodes in the tree of changes. Then enter a message and click 'Commit'. _A new commit is created. It appears in the list of commits in the Git Browser, while the project 'releasetest1' is selected. Its message equals the message you have previously entered. The list of objects in the Git Browser includes an item with your package's name, followed by '.package'.
+1. Expand all nodes in the tree of changes. Then enter a message and click 'Commit'. _A new commit is created. It appears in the list of commits in the Git Browser while the project 'releasetest1' is selected. Its message equals the message you have previously entered. The list of objects in the Git Browser includes an item with your package's name, followed by '.package'._
+
+## Different ways of assigning a path to a package
+
+1. Add the package in the root folder. _A subfolder \<root>/PackageName.package should be created after the package was first saved._
+2. Add the package in a subfolder that is not named like the package. _Another subfolder inside the chosen subfolder should be created, named \<chosenSubfolder>/PackageName.package after the package was first saved._
+3. Add the package in a subfolder that is already named like the package: 'PackageName.package'. _The package will be put into the selected folder, no intermediary folders will be added._
+
+In each case, the path of the package should be stable after the first save of the package. Subsequent saves should show the correct changes between the already saved package version and the currently loaded edition.
 
 # Git Browser
 
