@@ -21,6 +21,14 @@
 
 In each case, the path of the package should be stable after the first save of the package. Subsequent saves should show the correct changes between the already saved package version and the currently loaded edition.
 
+## Clone an existing Squeak project that uses Squot from GitHub
+
+How about hpi-swa-teaching/SWT17-Project-01?
+
+1. In the Git Browser, right-click on the projects list and choose 'Clone project'.
+2. Enter the URL of the repository at GitHub. Choose a local folder to store the git repository in.
+3. Checkout tip commit from the master branch.
+
 # Git Browser
 
 ## Tracking a Workspace
@@ -48,3 +56,7 @@ In each case, the path of the package should be stable after the first save of t
 1. Accept the changes. _No error is signalled. The store of the working copy should contain the workspace again._
 1. In the other workspace, enter something like: `workspace1686309 openLabel: 'Workspace'` and do it. _The tracked workspace should appear on the screen again, like it was saved in the first commit._
 1. Close the tracked workspace. Checkout the latest commit, in which the workspace has been removed. _No errors should be signalled. The workspace has disappeared again from the working copy's store._
+
+# Future
+
+## Clone an existing Squeak project that does NOT use Squot from GitHub
