@@ -23,7 +23,7 @@ In each case, the path of the package should be stable after the first save of t
 
 ## Clone an existing Squeak project that uses Squot from GitHub
 
-How about hpi-swa-teaching/SWT17-Project-01?
+How about https://github.com/hpi-swa-teaching/Gana.git?
 
 1. In the Git Browser, right-click on the projects list and choose 'Clone project'.
 2. Enter the URL of the repository at GitHub. Choose a local folder to store the git repository in.
